@@ -1,0 +1,78 @@
+.kanban-page {
+  display: flex;
+  flex-direction: column;
+}
+
+.kanban-board {
+  display: flex;
+  gap: 1.5rem;
+  flex: 1;
+  min-height: 0;
+}
+
+.kanban-col-wrapper {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  border-radius: 1rem;
+  background: rgba(13, 20, 36, 0.4);
+  overflow: hidden;
+  transition: background 0.3s;
+}
+
+.col-header {
+  padding: 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  background: rgba(0, 0, 0, 0.2);
+}
+
+.col-header h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.glow-text {
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+}
+.glow-cyan { background-image: linear-gradient(to right, var(--accent-cyan), #fff); }
+.glow-purple { background-image: linear-gradient(to right, var(--accent-purple), #fff); }
+.glow-teal { background-image: linear-gradient(to right, var(--accent-teal), #fff); }
+
+.col-count {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+  padding: 0.2rem 0.6rem;
+  border-radius: 1rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.col-content {
+  flex: 1;
+  padding: 1.25rem;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  transition: background 0.2s;
+}
+
+.col-content.drag-over {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+.empty-state {
+  margin-top: 2rem;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  border: 2px dashed rgba(255, 255, 255, 0.1);
+  padding: 2rem;
+  border-radius: 0.75rem;
+}
